@@ -818,7 +818,7 @@ h2, h3, h4 {
 }
 
 .reseau-btn:hover {
-    background: #241d1d; 
+    background: #dd0b0b; 
     border-color: var(--accent);
 }
 
@@ -950,7 +950,7 @@ h2, h3, h4 {
   letter-spacing: 1px;
   position: sticky; 
   top: 0;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(10, 137, 235, 0.1);
   color: #c0392b;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
