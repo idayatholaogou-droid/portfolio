@@ -943,6 +943,17 @@ h2, h3, h4 {
     letter-spacing: 2px;
     text-transform: uppercase;
 }
+.date-heure {
+  text-align: center;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  position: sticky; 
+  top: 0;
+  background: rgba(255, 255, 255, 0.1);
+  color: #c0392b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
 
 footer { background: #111; padding: 50px 40px 24px; }
 .footer-grid {

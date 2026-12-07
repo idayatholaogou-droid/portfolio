@@ -1,4 +1,20 @@
 
+function afficherDateHeure() {
+    const maintenant = new Date();
+
+    const date = maintenant.toLocaleDateString("fr-FR", {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric"
+    });
+    const heure = maintenant.toLocaleTimeString("fr-FR");
+    document.getElementById("date-heure").textContent = date + " | " + heure;
+  }
+
+  afficherDateHeure();                 
+  setInterval(afficherDateHeure, 1000);
+
 const cursorDot  = document.querySelector('.cursor-dot');
 const cursorRing = document.querySelector('.cursor-ring');
 
